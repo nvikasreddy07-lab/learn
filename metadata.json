@@ -1,0 +1,6 @@
+{
+  "name": "DAYFLOW",
+  "description": "Smart Student & HR Management System for Attendance, Leave Requests, and Academic Administration",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
